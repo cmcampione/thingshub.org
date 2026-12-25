@@ -772,7 +772,6 @@ export const updateThing = async (user, thingId, thingDTO) => {
 			throw new utils.ErrorCustom(httpStatusCodes.INTERNAL_SERVER_ERROR, "ThingDTO not created", 103);
 	}
 
-	thing.set(thingDTO);
 	thingModel.save(thing);
 
 	return {
