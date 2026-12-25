@@ -1,0 +1,5 @@
+{
+  "name": "ThingsHub",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postCreateCommand": "npm install -g npm-check-updates"
+}
